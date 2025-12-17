@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f6f7" />
+  <title>Step 1 — The Vehicle | Lease This Exotic</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <a class="icon-btn" href="index.html" aria-label="Back to start">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M15 18 9 12l6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+      </a>
+
+      <div class="brand">
+        Lease This Exotic<br />
+        <span style="opacity:.75">Putnam Leasing Pilot</span>
+      </div>
+
+      <a class="icon-btn" href="index.html" aria-label="Close demo">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+      </a>
+    </div>
+
+    <div class="progress" aria-label="Progress">
+      <div class="progress-row">
+        <div>
+          <div class="step-sub">Step 1 of 2</div>
+          <div class="step-title">The Vehicle</div>
+        </div>
+        <div class="step-sub">Next: Your Info</div>
+      </div>
+      <div class="progressbar" aria-hidden="true"><span style="width:50%"></span></div>
+    </div>
+  </header>
+
+  <main class="container layout" role="main">
+
+    <section class="card">
+      <div class="card-pad">
+        <p class="hint">
+          Built for <strong>fast thumb entry</strong>. This demo is pre-filled so you can tap <strong>Next</strong>
+          immediately (edit anything you want).
+        </p>
+
+        <form id="vehicleForm" class="form" action="step-2-info.html" method="get">
+          <!-- NOTE: Inputs intentionally omit `name=""` so the URL stays clean on GitHub Pages. -->
+
+          <div class="field">
+            <label for="make">Car make <span class="req">*</span></label>
+            <div class="select-wrap">
+              <select id="make" class="control" required>
+                <option value="">Select one…</option>
+                <option selected>Aston Martin</option>
+                <option>Bentley</option>
+                <option>Ferrari</option>
+                <option>Lamborghini</option>
+                <option>McLaren</option>
+                <option>Porsche</option>
+                <option>Rolls-Royce</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="model">Car model</label>
+            <input id="model" class="control" type="text" inputmode="text" placeholder="DB11, Urus, 720S…" value="DB11" />
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="year">Car year</label>
+              <input id="year" class="control" type="number" inputmode="numeric" placeholder="2024" value="2024" />
+            </div>
+
+            <div class="field">
+              <label for="mileage">Car mileage</label>
+              <input id="mileage" class="control" type="number" inputmode="numeric" placeholder="15,460" value="15460" />
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="minBudget">Minimum budget <span class="req">*</span></label>
+              <input id="minBudget" class="control" type="text" inputmode="numeric" placeholder="100000" value="100000" required />
+            </div>
+
+            <div class="field">
+              <label for="maxBudget">Maximum budget <span class="req">*</span></label>
+              <input id="maxBudget" class="control" type="text" inputmode="numeric" placeholder="1000000" value="1000000" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="terms">Lease terms <span class="req">*</span></label>
+            <div class="select-wrap">
+              <select id="terms" class="control" required>
+                <option value="">Select one…</option>
+                <option>12 months</option>
+                <option selected>18 months</option>
+                <option>24 months</option>
+                <option>36 months</option>
+              </select>
+            </div>
+          </div>
+
+        </form>
+      </div>
+    </section>
+
+    <aside class="card summary" aria-label="Summary">
+      <div class="summary-hero">
+        <img src="assets/img/car-silhouette.svg" alt="" />
+      </div>
+      <div class="summary-body">
+        <h3 class="summary-title">Summary</h3>
+
+        <div class="kv">
+          <div class="k">The Vehicle</div>
+          <div class="v">Aston Martin • DB11</div>
+        </div>
+        <div class="kv">
+          <div class="k">Year</div>
+          <div class="v">2024</div>
+        </div>
+        <div class="kv">
+          <div class="k">Mileage</div>
+          <div class="v">15,460</div>
+        </div>
+        <div class="kv">
+          <div class="k">Budget</div>
+          <div class="v">$100,000 – $1,000,000</div>
+        </div>
+        <div class="kv">
+          <div class="k">Lease Terms</div>
+          <div class="v">18 months</div>
+        </div>
+
+        <div class="details-note">
+          In production, this summary updates live as the user types.
+        </div>
+      </div>
+    </aside>
+
+  </main>
+
+  <footer class="action-bar" role="contentinfo" aria-label="Actions">
+    <div class="action-inner">
+      <button class="btn btn-primary btn-full" type="submit" form="vehicleForm">
+        Next <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M10 17l5-5-5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+      </button>
+      <a class="btn btn-ghost" href="index.html" aria-label="Cancel and return to start">Cancel</a>
+    </div>
+  </footer>
+
+</body>
+</html>

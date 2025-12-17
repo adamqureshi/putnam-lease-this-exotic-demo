@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f6f7" />
+  <title>Step 2 — Your Information | Lease This Exotic</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <a class="icon-btn" href="step-1-vehicle.html" aria-label="Go back to Step 1">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M15 18 9 12l6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+      </a>
+
+      <div class="brand">
+        Lease This Exotic<br />
+        <span style="opacity:.75">Putnam Leasing Pilot</span>
+      </div>
+
+      <a class="icon-btn" href="index.html" aria-label="Close demo">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+      </a>
+    </div>
+
+    <div class="progress" aria-label="Progress">
+      <div class="progress-row">
+        <div>
+          <div class="step-sub">Step 2 of 2</div>
+          <div class="step-title">Your Information</div>
+        </div>
+        <div class="step-sub">Next: Submit</div>
+      </div>
+      <div class="progressbar" aria-hidden="true"><span style="width:100%"></span></div>
+    </div>
+  </header>
+
+  <main class="container layout" role="main">
+
+    <section class="card">
+      <div class="card-pad">
+        <p class="hint">
+          Keep it quick: <strong>only the essentials</strong>, big tap targets, and a sticky action bar for thumbs.
+        </p>
+
+        <form id="infoForm" class="form" action="success.html" method="get">
+          <!-- NOTE: Inputs intentionally omit `name=""` so the URL stays clean on GitHub Pages. -->
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="first">First name <span class="req">*</span></label>
+              <input id="first" class="control" type="text" autocomplete="given-name" placeholder="Alex" value="Alex" required />
+            </div>
+            <div class="field">
+              <label for="last">Last name <span class="req">*</span></label>
+              <input id="last" class="control" type="text" autocomplete="family-name" placeholder="Morgan" value="Morgan" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email <span class="req">*</span></label>
+            <input id="email" class="control" type="email" autocomplete="email" inputmode="email" placeholder="alex@example.com" value="alex@example.com" required />
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label for="phone">Phone number <span class="req">*</span></label>
+              <input id="phone" class="control" type="tel" autocomplete="tel" inputmode="tel" placeholder="(555) 555-5555" value="(917) 000-0000" required />
+            </div>
+
+            <div class="field">
+              <label for="state">State <span class="req">*</span></label>
+              <div class="select-wrap">
+                <select id="state" class="control" autocomplete="address-level1" required>
+                  <option value="">Select one…</option>
+                  <option selected>AL</option>
+<option >AK</option>
+<option >AZ</option>
+<option >AR</option>
+<option >CA</option>
+<option >CO</option>
+<option >CT</option>
+<option >DE</option>
+<option >DC</option>
+<option >FL</option>
+<option >GA</option>
+<option >HI</option>
+<option >ID</option>
+<option >IL</option>
+<option >IN</option>
+<option >IA</option>
+<option >KS</option>
+<option >KY</option>
+<option >LA</option>
+<option >ME</option>
+<option >MD</option>
+<option >MA</option>
+<option >MI</option>
+<option >MN</option>
+<option >MS</option>
+<option >MO</option>
+<option >MT</option>
+<option >NE</option>
+<option >NV</option>
+<option >NH</option>
+<option >NJ</option>
+<option >NM</option>
+<option >NY</option>
+<option >NC</option>
+<option >ND</option>
+<option >OH</option>
+<option >OK</option>
+<option >OR</option>
+<option >PA</option>
+<option >RI</option>
+<option >SC</option>
+<option >SD</option>
+<option >TN</option>
+<option >TX</option>
+<option >UT</option>
+<option >VT</option>
+<option >VA</option>
+<option >WA</option>
+<option >WV</option>
+<option >WI</option>
+<option >WY</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="comments">Comments</label>
+            <textarea id="comments" class="control" placeholder="Anything Putnam should know?">Looking for a fast approval + delivery timeline.</textarea>
+          </div>
+
+          <div class="checkbox">
+            <input id="marketing" type="checkbox" checked />
+            <p>
+              I agree to receive marketing and promotional communications from Putnam Leasing
+              and understand I can opt out at any time.
+            </p>
+          </div>
+
+        </form>
+      </div>
+    </section>
+
+    <aside class="card summary" aria-label="Summary">
+      <div class="summary-hero">
+        <img src="assets/img/car-silhouette.svg" alt="" />
+      </div>
+      <div class="summary-body">
+        <h3 class="summary-title">Summary</h3>
+
+        <div class="kv">
+          <div class="k">The Vehicle</div>
+          <div class="v">Aston Martin • DB11</div>
+        </div>
+        <div class="kv">
+          <div class="k">Year</div>
+          <div class="v">2024</div>
+        </div>
+        <div class="kv">
+          <div class="k">Mileage</div>
+          <div class="v">15,460</div>
+        </div>
+        <div class="kv">
+          <div class="k">Budget</div>
+          <div class="v">$100,000 – $1,000,000</div>
+        </div>
+        <div class="kv">
+          <div class="k">Lease Terms</div>
+          <div class="v">18 months</div>
+        </div>
+
+        <div class="details-note">
+          In production, summary + validation rules can be brand-aligned to Putnam’s Lease Navigator.
+        </div>
+      </div>
+    </aside>
+
+  </main>
+
+  <footer class="action-bar" role="contentinfo" aria-label="Actions">
+    <div class="action-inner">
+      <div class="action-split">
+        <a class="btn btn-secondary" href="step-1-vehicle.html" aria-label="Back to Step 1">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M15 18 9 12l6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg> Previous
+        </a>
+        <button class="btn btn-primary" type="submit" form="infoForm">
+          Submit <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M10 17l5-5-5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+        </button>
+      </div>
+      <a class="btn btn-ghost" href="index.html" aria-label="Cancel and return to start">Cancel</a>
+    </div>
+  </footer>
+
+</body>
+</html>
